@@ -1,0 +1,52 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f1e7d4">
+  <meta name="description" content="万历十年：以明代万历初年为背景的政治治理模拟器。政治地图、官制、派系、财政、九边军议与文字事件。">
+  <title>万历十年 · 帝国治理模拟器</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/process.css?v=0.3.22">
+</head>
+<body>
+  <div class="app">
+    <header id="topbar"></header>
+    <nav id="nav"></nav>
+    <main id="view"></main>
+  </div>
+  <div id="toast" class="toast-stack" aria-live="polite" aria-atomic="false"></div>
+  <div id="modal-root"></div>
+  <section class="process-panel" id="process-section" style="width:min(1500px,calc(100% - 40px));margin:22px auto 34px;">
+    <div class="panel-head"><h2>事项办理</h2><span class="panel-note">流程模拟 · 本地存档</span></div>
+    <p class="fine">从官员档案发起任用、举报、巡视等事项；流程与中央、舆图共用，仅作制度模拟。</p>
+    <div class="process-toolbar"><div id="process-tabs" class="process-tabs"></div><button id="process-new" class="btn small primary">＋ 新建事项</button></div>
+    <div id="process-stats" class="process-stats"></div>
+    <div id="process-list" class="process-list"></div>
+  </section>
+  <div id="process-modal" class="atlas-modal" hidden>
+    <div class="atlas-modal-card" role="dialog" aria-modal="true" aria-label="事项办理">
+      <button class="atlas-modal-close" data-process-close aria-label="关闭">×</button>
+      <div id="process-modal-body"></div>
+    </div>
+  </div>
+  <noscript>
+    <div style="padding:40px;text-align:center;font-family:serif">本作需要启用 JavaScript 才能运行。</div>
+  </noscript>
+  <script src="js/data.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/ui.js?v=0.3.22"></script>
+  <script src="js/process.js?v=0.3.22"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
